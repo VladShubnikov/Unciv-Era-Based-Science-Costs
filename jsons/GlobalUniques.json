@@ -1,6 +1,6 @@
 {
-  "name": "GlobalUniques",
-  "unitUniques": [
-    "[100]% XP gained from combat"
+  "name": "Global Uniques",
+  "uniques": [
+    "[+100]% XP gained from combat"
   ]
 }
